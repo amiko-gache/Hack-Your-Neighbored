@@ -1,0 +1,25 @@
+header {
+    display: flex;
+    justify-content: space-around;
+    color: white;
+    background-color: black;
+    border: 5px solid rgb(0, 82, 0);
+    padding: 36px;
+    font-size: 36px;
+    width: 95,5%;
+}
+
+.name {
+    display: flex;
+    font-size: 48px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: white;
+}
+
+nav {
+    display: flex;
+    gap: 10px;
+}
