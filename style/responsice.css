@@ -1,2 +1,69 @@
+@media (max-width: 1024px) {
+  nav a {
+    font-size: 18px;
+  }
+  h1 {
+    font-size: 36px;
+  }
+
+  .hero-title {
+    font-size: 30px;
+    margin-bottom: 12px;
+    text-align: center;
+  }
+
+  .hero-image img {
+    width: 400px;
+    height: auto;
+    }
+
+    .hero-section {
+    height: 70vh;
+    gap: 100px;
+    }
+
+    .friend-card img {
+    height: 250px;
+    }
+
+    .contact-title {
+    font-size: 18px;
+    }
+
+}
+
 @media (max-width: 768px) {
+  .hero-section {
+    gap: 50px;
+    }
+
+    .hero-image img {
+    width: 300px;
+    height: auto;
+    }
+}
+
+@media (max-width: 580px) {
+    .contact-section {
+    padding: 64px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    }
+
+}
+
+
+@media (max-width: 660px) {
+
+    .burger-menu {
+    display: block;
+    color: white;
+  }
+
+    nav {
+    display: none;
+  }
+
 }

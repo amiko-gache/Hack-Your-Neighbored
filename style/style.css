@@ -24,6 +24,13 @@ nav {
     gap: 10px;
 }
 
+.burger-menu {
+  display: none;
+  background-color: rgb(0, 0, 0);
+  border: 2px solid #fff;
+  border-radius: 5px;
+}
+
 .hero-section {
   background-image: url(../images/abstract-binary-code-style-green-matrix-background_1055-24918.avif);
   background-position: center;
@@ -89,6 +96,7 @@ nav {
   gap: 24px;
   margin-top: 48px;
 }
+
 .friend-card {
   background: black;
   color: white;
@@ -130,6 +138,7 @@ nav {
 .hack-btn:hover {
   background: darkgreen;
 }
+
 
 
 .contact-section {
