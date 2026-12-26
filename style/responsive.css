@@ -35,11 +35,7 @@
 @media (max-width: 768px) {
   .hero-section {
     gap: 50px;
-    }
-
-    .hero-image img {
-    width: 300px;
-    height: auto;
+    flex-direction: column;
     }
 }
 
@@ -51,6 +47,11 @@
     align-items: center;
     justify-content: space-between;
     }
+
+    .around-grid {
+    grid-template-columns: 1fr;
+    padding: 36px;
+  }
 
 }
 
@@ -64,6 +65,15 @@
 
     nav {
     display: none;
+  }
+
+
+  .name {
+    font-size: 24px;
+  }
+
+  .name-title{
+    font-size: 24px;
   }
 
 }
